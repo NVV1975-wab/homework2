@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Helvetica, Arial, sans-serif;
+  background: radial-gradient(circle at top, #2c3344 0%, #202020 55%);
+  color: #ffffff;
+}
+
+.container {
+  max-width: 580px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+
+.comments {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.comment {
+  padding: 20px;
+  border-radius: 16px;
+  background: #8a2be2;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.comment:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+  font-size: 16px;
+}
+
+.comment-header div:first-child {
+  font-weight: 700;
+  word-break: break-word;
+}
+
+.comment-header div:last-child {
+  color: #ffffffcc;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.comment-body {
+  margin-bottom: 12px;
+}
+
+.comment-text {
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.45;
+  font-size: 16px;
+}
+
+.comment-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.likes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.likes-counter {
+  min-width: 12px;
+  font-size: 16px;
+}
+
+.like-button {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 22px 22px;
+  cursor: pointer;
+  transition: transform 0.12s ease;
+  background-image: url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 22 22' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11.11 16.95L11 17.06L10.88 16.94C6.41 12.85 3.5 10.2 3.5 7.5C3.5 5.5 5.04 4 7 4C8.24 4 9.44 4.62 10.22 5.61L11 6.61L11.78 5.61C12.56 4.62 13.76 4 15 4C16.96 4 18.5 5.5 18.5 7.5C18.5 10.2 15.59 12.86 11.11 16.95Z' stroke='white' stroke-width='1.6'/%3E%3C/svg%3E");
+}
+
+.like-button:hover {
+  transform: scale(1.12);
+}
+
+.like-button.-active-like {
+  background-image: url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 22 22' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11.11 16.95L11 17.06L10.88 16.94C6.41 12.85 3.5 10.2 3.5 7.5C3.5 5.5 5.04 4 7 4C8.24 4 9.44 4.62 10.22 5.61L11 6.61L11.78 5.61C12.56 4.62 13.76 4 15 4C16.96 4 18.5 5.5 18.5 7.5C18.5 10.2 15.59 12.86 11.11 16.95Z' fill='%23ff0000' stroke='%23ff0000' stroke-width='1.2'/%3E%3C/svg%3E");
+}
+
+.add-form {
+  padding: 20px;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.add-form-name,
+.add-form-text {
+  width: 100%;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #e8e8e8;
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+  resize: none;
+}
+
+.add-form-name:focus,
+.add-form-text:focus {
+  box-shadow: 0 0 0 2px #8a2be2;
+}
+
+.add-form-row {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.add-form-button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 18px;
+  background: #bcec30;
+  font-size: 16px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.add-form-button:hover {
+  transform: translateY(-1px);
+}
+
+.add-form-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 520px) {
+  .container {
+    padding: 24px 12px 48px;
+  }
+
+  .comment,
+  .add-form {
+    padding: 16px;
+  }
+
+  .comment-header {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
