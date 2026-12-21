@@ -202,7 +202,7 @@
         {
           "lineNumber": 18,
           "source": "human",
-          "confidence": 0,
+          "confidence": 0.98,
           "originalSource": "ai",
           "editHistory": [
             {
@@ -330,9 +330,163 @@
               "source": "uncertain",
               "confidence": 0.35,
               "characterDelta": 0
+            },
+            {
+              "timestamp": 1797857844428,
+              "changeType": "insert",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": 1
+            },
+            {
+              "timestamp": 1797857844461,
+              "changeType": "replace",
+              "source": "human",
+              "confidence": 0,
+              "characterDelta": 0
+            },
+            {
+              "timestamp": 1797857846711,
+              "changeType": "insert",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": 1
+            },
+            {
+              "timestamp": 1797857852440,
+              "changeType": "replace",
+              "source": "human",
+              "confidence": 0,
+              "characterDelta": 6
+            },
+            {
+              "timestamp": 1797857854697,
+              "changeType": "insert",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": 1
+            },
+            {
+              "timestamp": 1797857860289,
+              "changeType": "replace",
+              "source": "ai",
+              "confidence": 0.85,
+              "characterDelta": 41
+            },
+            {
+              "timestamp": 1797857928531,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -2
+            },
+            {
+              "timestamp": 1797857929081,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857929239,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857929481,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857929646,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857929859,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857930042,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857930154,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857930335,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857930474,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857930667,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857931091,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857931694,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797857935981,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -2
+            },
+            {
+              "timestamp": 1797857939600,
+              "changeType": "delete",
+              "source": "human",
+              "confidence": 0.98,
+              "characterDelta": -1
+            },
+            {
+              "timestamp": 1797860082943,
+              "changeType": "replace",
+              "source": "uncertain",
+              "confidence": 0.3,
+              "characterDelta": 0
             }
           ],
-          "lastModified": 1797856734802,
+          "lastModified": 1797860082943,
           "isModified": true,
           "isGitChanged": true
         },
@@ -378,7 +532,1465 @@
       "totalAILines": 20,
       "totalHumanLines": 2,
       "totalUncertainLines": 0,
-      "lastUpdated": 1797856834922
+      "lastUpdated": 1797860082943
+    },
+    "c:\\Users\\ASUS\\OneDrive\\Desktop\\JS обучение\\homework2\\comments.js": {
+      "filePath": "c:\\Users\\ASUS\\OneDrive\\Desktop\\JS обучение\\homework2\\comments.js",
+      "lines": [
+        {
+          "lineNumber": 0,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "human",
+          "editHistory": [
+            {
+              "timestamp": 1797860140563,
+              "changeType": "insert",
+              "source": "ai",
+              "confidence": 1,
+              "characterDelta": 348
+            }
+          ],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 1,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 2,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 3,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 4,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 5,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 6,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 7,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 8,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 9,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 10,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 11,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 12,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 13,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 14,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 15,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860140565,
+          "isModified": false,
+          "isGitChanged": true
+        }
+      ],
+      "totalAILines": 16,
+      "totalHumanLines": 0,
+      "totalUncertainLines": 0,
+      "lastUpdated": 1797860140565
+    },
+    "c:\\Users\\ASUS\\OneDrive\\Desktop\\JS обучение\\homework2\\render.js": {
+      "filePath": "c:\\Users\\ASUS\\OneDrive\\Desktop\\JS обучение\\homework2\\render.js",
+      "lines": [
+        {
+          "lineNumber": 0,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "human",
+          "editHistory": [
+            {
+              "timestamp": 1797860164981,
+              "changeType": "insert",
+              "source": "ai",
+              "confidence": 1,
+              "characterDelta": 1402
+            }
+          ],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 1,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 2,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 3,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 4,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 5,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 6,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 7,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 8,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 9,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 10,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 11,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 12,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 13,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 14,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 15,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 16,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 17,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 18,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 19,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 20,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 21,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 22,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 23,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 24,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 25,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 26,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 27,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 28,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 29,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 30,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 31,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 32,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 33,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 34,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 35,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 36,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 37,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 38,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 39,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 40,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 41,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 42,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 43,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 44,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 45,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860164981,
+          "isModified": false,
+          "isGitChanged": true
+        }
+      ],
+      "totalAILines": 46,
+      "totalHumanLines": 0,
+      "totalUncertainLines": 0,
+      "lastUpdated": 1797860164982
+    },
+    "c:\\Users\\ASUS\\OneDrive\\Desktop\\JS обучение\\homework2\\handlers.js": {
+      "filePath": "c:\\Users\\ASUS\\OneDrive\\Desktop\\JS обучение\\homework2\\handlers.js",
+      "lines": [
+        {
+          "lineNumber": 0,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "human",
+          "editHistory": [
+            {
+              "timestamp": 1797860207274,
+              "changeType": "insert",
+              "source": "ai",
+              "confidence": 1,
+              "characterDelta": 2096
+            }
+          ],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 1,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 2,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 3,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 4,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 5,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 6,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 7,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 8,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 9,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 10,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 11,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 12,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 13,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 14,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 15,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 16,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 17,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 18,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 19,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 20,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 21,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 22,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 23,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 24,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 25,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 26,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 27,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 28,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 29,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 30,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 31,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 32,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 33,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 34,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 35,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 36,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 37,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 38,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 39,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 40,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 41,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 42,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 43,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 44,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 45,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 46,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 47,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 48,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 49,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 50,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 51,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 52,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 53,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 54,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 55,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 56,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 57,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 58,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 59,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 60,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 61,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 62,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 63,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 64,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 65,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 66,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 67,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 68,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 69,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 70,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 71,
+          "source": "ai",
+          "confidence": 1,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860207275,
+          "isModified": false,
+          "isGitChanged": true
+        }
+      ],
+      "totalAILines": 72,
+      "totalHumanLines": 0,
+      "totalUncertainLines": 0,
+      "lastUpdated": 1797860207275
+    },
+    "c:\\Users\\ASUS\\OneDrive\\Desktop\\JS обучение\\homework2\\main.js": {
+      "filePath": "c:\\Users\\ASUS\\OneDrive\\Desktop\\JS обучение\\homework2\\main.js",
+      "lines": [
+        {
+          "lineNumber": 0,
+          "source": "ai",
+          "confidence": 0.8999999999999999,
+          "originalSource": "human",
+          "editHistory": [
+            {
+              "timestamp": 1797860238423,
+              "changeType": "insert",
+              "source": "ai",
+              "confidence": 0.8999999999999999,
+              "characterDelta": 140
+            }
+          ],
+          "lastModified": 1797860238424,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 1,
+          "source": "ai",
+          "confidence": 0.8999999999999999,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860238424,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 2,
+          "source": "ai",
+          "confidence": 0.8999999999999999,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860238424,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 3,
+          "source": "ai",
+          "confidence": 0.8999999999999999,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860238424,
+          "isModified": false,
+          "isGitChanged": true
+        },
+        {
+          "lineNumber": 4,
+          "source": "ai",
+          "confidence": 0.8999999999999999,
+          "originalSource": "ai",
+          "editHistory": [],
+          "lastModified": 1797860238424,
+          "isModified": false,
+          "isGitChanged": true
+        }
+      ],
+      "totalAILines": 5,
+      "totalHumanLines": 0,
+      "totalUncertainLines": 0,
+      "lastUpdated": 1797860238424
     }
   }
 }
