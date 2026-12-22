@@ -1,5 +1,6 @@
-import { comments } from "./comments.js";
+import { comments, replaceComments } from "./comments.js";
 import { renderComments } from "./render.js";
+import { fetchComments, postComment } from "./api.js";
 
 export function initLikeListeners() {
   const likeButtons = document.querySelectorAll(".like-button");
@@ -34,16 +35,6 @@ export function initReplyListeners() {
   }
 }
 
-function formatDate(date) {
-  const day = String(date.getDate()).padStart(2, "0");
-  const month = String(date.getMonth() + 1).padStart(2, "0");
-  const year = String(date.getFullYear()).slice(-2);
-  const hours = String(date.getHours()).padStart(2, "0");
-  const minutes = String(date.getMinutes()).padStart(2, "0");
-
-  return `${day}.${month}.${year} ${hours}:${minutes}`;
-}
-
 export function initFormListeners() {
   const nameInput = document.querySelector(".add-form-name");
   const commentInput = document.querySelector(".add-form-text");
@@ -53,20 +44,28 @@ export function initFormListeners() {
     const name = nameInput.value.trim();
     const text = commentInput.value.trim();
 
-    if (!name || !text) {
+    if (name.length < 3 || text.length < 3) {
+      alert("Имя и текст должны быть не короче 3 символов");
       return;
     }
 
-    comments.push({
-      name,
-      date: formatDate(new Date()),
-      text,
-      likes: 0,
-      isLiked: false,
-    });
+    addButton.disabled = true;
+    addButton.textContent = "Комментарий добавляется...";
 
-    nameInput.value = "";
-    commentInput.value = "";
-    renderComments();
+    postComment({ name, text })
+      .then(() => fetchComments())
+      .then((loadedComments) => {
+        replaceComments(loadedComments);
+        nameInput.value = "";
+        commentInput.value = "";
+        renderComments();
+      })
+      .catch((error) => {
+        alert(error.message);
+      })
+      .finally(() => {
+        addButton.disabled = false;
+        addButton.textContent = "Написать";
+      });
   });
 }
