@@ -11,25 +11,33 @@ function formatDate(date) {
 }
 
 function mapComment(apiComment) {
+  const authorName =
+    apiComment.author && apiComment.author.name
+      ? apiComment.author.name
+      : apiComment.name || "";
+
   return {
-    name: apiComment.author.name,
+    name: authorName,
     date: formatDate(new Date(apiComment.date)),
-    text: apiComment.text,
-    likes: apiComment.likes,
-    isLiked: apiComment.isLiked,
+    text: apiComment.text || "",
+    likes: apiComment.likes || 0,
+    isLiked: Boolean(apiComment.isLiked),
   };
 }
 
 export function fetchComments() {
-  return fetch(API_URL).then((response) => {
-    if (!response.ok) {
-      throw new Error("Не удалось загрузить комментарии");
-    }
+  return fetch(API_URL)
+    .then((response) => {
+      if (!response.ok) {
+        throw new Error("Не удалось загрузить комментарии");
+      }
 
-    return response.json();
-  }).then((data) => {
-    return data.comments.map(mapComment);
-  });
+      return response.json();
+    })
+    .then((data) => {
+      const apiComments = data.comments || [];
+      return apiComments.map(mapComment);
+    });
 }
 
 export function postComment({ name, text }) {
@@ -42,7 +50,9 @@ export function postComment({ name, text }) {
   }).then((response) => {
     if (response.status === 400) {
       return response.json().then((data) => {
-        throw new Error(data.error);
+        throw new Error(
+          data.error || "Имя и текст должны быть не короче 3 символов"
+        );
       });
     }
 
@@ -54,6 +64,6 @@ export function postComment({ name, text }) {
       throw new Error("Не удалось добавить комментарий");
     }
 
-    return response.json();
+    return true;
   });
 }

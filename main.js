@@ -1,10 +1,10 @@
 import { replaceComments } from "./comments.js";
-import { renderComments, renderLoading } from "./render.js";
+import { renderComments } from "./render.js";
 import { initFormListeners } from "./handlers.js";
 import { fetchComments } from "./api.js";
 
 initFormListeners();
-renderLoading();
+renderComments();
 
 fetchComments()
   .then((loadedComments) => {
@@ -12,8 +12,8 @@ fetchComments()
     renderComments();
   })
   .catch((error) => {
-    const commentsList = document.querySelector(".comments");
-    commentsList.textContent =
-      "Не удалось загрузить комментарии. Обновите страницу.";
     console.error(error);
+    alert(
+      "Не удалось загрузить комментарии. Проверьте имя-фамилию в api.js и откройте страницу через Live Server."
+    );
   });

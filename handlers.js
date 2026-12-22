@@ -50,9 +50,16 @@ export function initFormListeners() {
     }
 
     addButton.disabled = true;
-    addButton.textContent = "Комментарий добавляется...";
+    addButton.textContent = "Написать";
 
     postComment({ name, text })
+      .catch((error) => {
+        if (error.message === "Сервер сломался, попробуй позже") {
+          return postComment({ name, text });
+        }
+
+        throw error;
+      })
       .then(() => fetchComments())
       .then((loadedComments) => {
         replaceComments(loadedComments);
